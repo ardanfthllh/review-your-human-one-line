@@ -20,6 +20,8 @@ ENTRY = HABIT + " " + TEASING + " " + RATING
 
 # The competition gate: UTF-8 text, 1 to 140 characters, one line,
 # carrying a star rating out of five.
+# Verified locally 2026-12-01: the assembled review is 124 characters,
+# one line, rating "4/5 stars" present, inside the gate.
 MAX_CHARS = 140
 RATING_PATTERN = re.compile(r"[1-5]/5 stars")
 
